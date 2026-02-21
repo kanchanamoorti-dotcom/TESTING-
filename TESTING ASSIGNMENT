@@ -1,0 +1,113 @@
+1.EXPAIN THE ADVANTAGES AND DISADVANTAGES OF EXPERENCE BASED TESTING :
+EXPERIENCE BASED TESTING:
+       Experience-Based Testing is a software testing approach where test cases are designed based on the tester’s experience, domain knowledge,
+intuition, and past project learning, rather than only depending on formal requirement documents.
+
+COMMON TECHNIQUES UNDER EBT:
+    Exploratory Testing
+    Error Guessing
+    Checklist-Based Testing
+
+ADVANTAGES OF EXPERIENCE BASED TESTING:
+
+1.IDENTIFIES  CRITICAL & HIDDEN DEFECTS:
+          Experienced testers can predict high-risk areas and find defects that structured test cases may miss.
+2.TIME SAVING:
+          No need for detailed test case preparation before execution.
+Very useful when project deadlines are short.
+3️.EFFECTIVE WITH INCOMPLETE REQUIREMENTS:
+          Works well when documentation is unclear or changing frequently (common in Agile projects).
+4️.FLEXIBLE APPROACH:
+          Testers can adapt immediately to requirement changes without rewriting documents.
+5️.Cost-Effective COST EFFECTIVE:
+          Less documentation effort reduces overall testing cost.
+6️.ENCOURAGES CRITICAL THINKING:
+          Improves tester creativity and analytical skills.
+
+DISADVANTAGE OF EXPERIENCE BASED TESTING:
+1️.HIGHLY DEPENDENT ONN TESTER SKILL:
+          If the tester lacks experience, important defects may be missed.
+2️.LACK OF DOCUMENTAION:
+          Difficult to track what scenarios were tested.
+3️.HARD TO MEASURE TEST COVERAGE:
+          No clear proof of how much of the application was tested.
+4️.NOT SUITABLE FOR LARGE OR COMPLEX PROJECTS ALONE:
+          Should be combined with specification-based or structured testing techniques.
+5.Risk KNOWLEDGE DEPENDENCY RISK:
+          If the experienced tester leaves the organization, their knowledge may be lost.
+
+
+2.EXPAIN IN DETEAIL ABOUT DEFECT LIFE CYCLE:
+DEFECT OF LIFE CYCLE:
+           The Defect Life Cycle (also called Bug Life Cycle) is the process a defect goes through from the time it is identified until it is closed.
+It defines the different statuses of a defect in software testing.
+What is a Defect?
+          A defect is a deviation between the expected result and the actual result of the application.
+               1.Expected Result 
+               2.Actual Result 
+
+WHY DEFECT LIFE CYCLE IS IMPORTANT:
+      1. Ensures every defect is tracked
+      2. Improves communication between teams
+      3. Helps in quality improvement
+      4. Provides project status reports
+      5. Avoids missing critical bugs
+
+DEFECT LIFE CYCLE STAGES:
+1.NEW:
+    Tester identifies a defect.
+    Logs it in a defect tracking tool (like JIRA, Bugzilla).
+    Status is set to New.
+2️.ASSIGNED:
+    Test Lead or Manager reviews the defect.
+    Assigns it to the appropriate developer.
+    Status becomes Assigned.
+3️.OPEN:
+    Developer starts analyzing the defect.
+    Status changes to Open.
+4️.FIXED:
+    Developer fixes the defect in the code.
+    Status updated to Fixed.
+    Sent back to tester for verification.
+5️.RETEST:
+    Tester retests the defect using same test steps.
+    Checks whether issue is resolved.
+6️.VERIFIED:
+    If the defect is fixed correctly.
+    Status marked as Verified.
+7️.CLOSED:
+    After successful verification.
+    Defect is officially Closed.
+
+ADDITIONAL DEFECT STATUSES:
+1.REOPENED:
+    If defect still exists after fix.
+    Tester changes status to Reopened.
+2.REJECTED
+    Developer says it is not a valid defect.
+    May be misunderstanding or expected behavior.
+3.DUPLICATE:
+    same defect already reported.
+4.DEFERRED 
+    Fix postponed to future release.
+5.NOT A BUG:
+    Application works as per requirement.
+
+DEFECT LIFE CYLCE FLOW :
+         New → Assigned → Open → Fixed → Retest → Verified → Closed
+If not fixed → Reopened → Assigned → Open → Fixed → Retest → Verified → Closed
+
+REAL TIME EXAMPLE:
+Project: Online Shopping Website
+ISSUE:
+   User adds product to cart, but total amount is not updated.
+STEPS:
+   1. Tester logs defect
+   2.Assigned to developer 
+   3.Developer checks code 
+   4.Developer fixes calculation logic 
+   5.Tester retest
+   6.Total updates correctly 
+   7.Defect closed 
+
+
